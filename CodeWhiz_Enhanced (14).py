@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Codewhiz 2.0 - Coding Habit Monitor  (Python edition, standard library only)
+Codewhiz 2.0 - Coding Habit Monitor  (Python edition, standard library only).
 ============================================================================
 Everything from the PBL report, plus:
 
